@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel Barbearia</title>
+<style>
+body{margin:0;background:#111;color:#fff;font-family:Arial,sans-serif;overflow:hidden}
+.topo{background:#d6a23a;color:#111;padding:15px;text-align:center;font-size:32px;font-weight:bold}
+.info{display:flex;justify-content:space-between;padding:10px 20px;font-size:22px}
+.marquee,.cortes{white-space:nowrap;overflow:hidden}
+.marquee{background:#d6a23a;color:#111;padding:10px 0;font-weight:bold}
+.marquee span,.cortes span{display:inline-block;padding-left:100%;animation:rolar 25s linear infinite}
+.cortes{background:#222;padding:10px 0}
+@keyframes rolar{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+.video{height:60vh;padding:10px}
+.video iframe{width:100%;height:100%;border:0}
+.whats{background:#25D366;padding:15px;text-align:center;font-size:28px;font-weight:bold}
+</style>
+</head>
+<body>
+<div class="topo">💈 BARBEARIA</div>
+
+<div class="marquee">
+<span>Seja bem vindo(a)! Aguarde ser atendido! Siga nossas redes sociais.</span>
+</div>
+
+<div class="info">
+<div>@barbearia_exemplo</div>
+<div id="relogio"></div>
+</div>
+
+<div class="video">
+<iframe
+src="https://drive.google.com/file/d/11PvejCD0mAghHyc39fHtpetZ_K5IgQJj/preview"
+allow="autoplay">
+</iframe>
+</div>
+
+<div class="cortes">
+<span>💈 Degradê • Low Fade • Mid Fade • Social • Navalhado • Mullet • Barba Completa • Buzz Cut 💈</span>
+</div>
+
+<div class="whats">WhatsApp: (47) 99999-9999</div>
+
+<script>
+function atualizar(){
+const agora=new Date();
+document.getElementById('relogio').innerHTML=agora.toLocaleString('pt-BR');
+}
+setInterval(atualizar,1000);
+atualizar();
+</script>
+</body>
+</html>
